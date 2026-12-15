@@ -401,7 +401,7 @@ def main(argv):
 def run(root, opts):
     draft = read_draft(opts["draft"])
     scope = opts["scope"]
-    previous = ctxlib.load_json_file(ctxlib.safe_path(root, ctxlib.STAMP_REL)) or {}
+    previous = ctxlib.load_stamp(root) or {}
     targets = set(resolve_targets(opts["targets"])) | set(previous.get("targets", []))
     relatives = {ctxlib.AGENTS_MD, *draft[3]}
     relatives.update(rel + "/" + ctxlib.AGENTS_MD for rel in draft[2])
@@ -416,7 +416,7 @@ def run(root, opts):
 def run_with_draft(root, opts, draft):
     scope = opts["scope"]
     size_class, file_count, unit_count = ctxlib.classify(root)
-    previous_stamp = ctxlib.load_json_file(ctxlib.safe_path(root, ctxlib.STAMP_REL)) or {}
+    previous_stamp = ctxlib.load_stamp(root) or {}
     targets = sorted(set(resolve_targets(opts["targets"])) | set(previous_stamp.get("targets", [])))
     agents_body, claude_body, nested, supporting = draft
 
@@ -437,7 +437,7 @@ def run_with_draft(root, opts, draft):
         for rel, _text in outputs:
             ctxlib.safe_path(ctxlib.safe_path(root, scope), os.path.relpath(os.path.join(root, rel), os.path.join(root, scope)))
 
-    stamp = ctxlib.load_json_file(os.path.join(root, ctxlib.STAMP_REL))
+    stamp = ctxlib.load_stamp(root)
     for rel, entry in (stamp or {}).get("contextFiles", {}).items():
         if ctxlib.supporting_scope(rel) is None or rel in dict(outputs):
             continue

@@ -81,7 +81,7 @@ def main(argv):
     opts["scope"] = ctxlib.selected_scope(root, start, opts["scope"])
     if os.path.exists(ctxlib.safe_path(root, ctxlib.JOURNAL_REL)):
         raise ctxlib.CtxError("interrupted write requires recovery before stamping", 4)
-    existing = ctxlib.load_json_file(os.path.join(root, ctxlib.STAMP_REL))
+    existing = ctxlib.load_stamp(root)
     if opts["accept"] and existing is None:
         sys.stdout.write(ctxlib.NOSTAMP_LINE + "\n")
         return 3

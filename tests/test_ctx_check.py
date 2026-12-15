@@ -464,6 +464,16 @@ check("6c that line names the Claude Code command and the words other agents use
       "/contextify:contextify init" in r.stdout and '"contextify init"' in r.stdout,
       "stdout=%r" % r.stdout)
 
+for bad_stamp in ("{bad", "", "null", "[]"):
+    write(repo6, ".contextify/stamp.json", bad_stamp)
+    for mode in ([], ["--ci"], ["--git"]):
+        r = ctx_check(repo6, mode)
+        check("6d invalid stamp %r in %s needs repair, never init" % (bad_stamp, mode),
+              r.returncode == 1 and not r.stdout and ".contextify/stamp.json" in r.stderr
+              and "restore" in r.stderr and "JSON" in r.stderr and "no stamp" not in r.stderr,
+              "exit %d stdout=%r stderr=%r" % (r.returncode, r.stdout, r.stderr))
+    check("6e check preserves invalid stamp", read(repo6, ".contextify/stamp.json") == bad_stamp)
+
 
 # ======================================================================================
 print("--- 7. not a git repository ---")
@@ -906,6 +916,14 @@ check("18f the copilot pointer links ../AGENTS.md", "../AGENTS.md" in copilot18,
 generated18 = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", ".cursor/rules/contextify.mdc",
                ".github/copilot-instructions.md"]
 occurrences = sum(read(repo18, rel).count(UNIQUE) for rel in generated18)
+for rel in generated18:
+    check("18h %s names the same plugin command as the drift notice" % rel,
+          "regenerate: /contextify:contextify update" in read(repo18, rel))
+    write(repo18, rel, read(repo18, rel).replace("/contextify:contextify update", "/contextify update"))
+r = ctx_write(repo18, draft18, targets="claude,gemini,copilot,cursor-rule")
+check("18i reapplying unchanged prose upgrades the old header in place",
+      r.returncode == 0 and all("regenerate: /contextify:contextify update" in read(repo18, rel)
+                                for rel in generated18), r.stderr)
 check("18g the unique sentence occurs exactly once across every generated file",
       occurrences == 1, "%d occurrences" % occurrences)
 

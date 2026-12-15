@@ -26,7 +26,7 @@ is deliberately sparse and why the line budgets exist at all.
 ## The hook never rewrites
 
 Git and host-session checks only read and print; CI may append its job summary. A stale `AGENTS.md` stays stale, and the notice keeps appearing at
-each installed commit/push checkpoint until a human or an agent runs `/contextify update`. Session checks are optional.
+each installed commit/push checkpoint until a human or an agent runs `/contextify:contextify update`. Session checks are optional.
 
 ## Bounded parsers leave some evidence unverified
 

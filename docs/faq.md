@@ -45,7 +45,7 @@ The checker makes no model calls. A fresh Git check is silent; a drift notice co
 ## Why commit .contextify/stamp.json
 
 So the freshness check is shared, not personal. When `stamp.json` is committed, one person's
-`/contextify update` after a refactor quiets the notice for every clone that pulls the new commit,
+`/contextify:contextify update` after a refactor quiets the notice for every clone that pulls the new commit,
 instead of every teammate separately hitting and re-fixing the same drift. See
 [D14](design/DECISIONS.md).
 
