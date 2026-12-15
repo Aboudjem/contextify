@@ -239,10 +239,10 @@ echo ".agents/" >> .gitignore
 make test
 ```
 
-它在 2026-11-17 的输出如下（每个套件一行摘要，按运行顺序）：
+它在 2026-12-16 的输出如下（每个套件一行摘要，按运行顺序）：
 
 ```text
-tests/test_ctx_check.py        128/128 checks passed
+tests/test_ctx_check.py        150/150 checks passed
 tests/test_verify_claims.py     30/30 checks passed
 tests/test_hooks.py             Ran 22 tests, OK
 tests/test_regressions.py       Ran 25 tests, OK

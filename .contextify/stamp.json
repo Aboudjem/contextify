@@ -440,20 +440,20 @@
       }
     ]
   },
-  "commit": "1f6f1ffc7368c058692ca66403731c47d0bf05b4",
+  "commit": "2674672726b915561fe93bb1445ddab1c3d3e7bd",
   "contextFiles": {
     "AGENTS.md": {
-      "digest": "sha256:2e52711a7edaf058db4f9541eef478d378f20b28e8a8f8597cba115d1e14530b",
+      "digest": "sha256:13d4d4c778d4259d611584e868b9b5fd0fe9ee15c35ed934adcb0acae0d49f35",
       "kind": "file",
       "managedBlockDigest": "sha256:782b8d7919c45aaac45bbdead8b81617e5d947d6a0f96769c64b43da64bd685e"
     },
     "docs/context/architecture.md": {
-      "digest": "sha256:354659d21cca45ad5f6098038c1a90dd1cb0963b61d20c714e2254ec1ff009b4",
+      "digest": "sha256:44caf55022501b0d6d40e2535034b3c0a7a8db06dde5bc6dea819abfaa441ebc",
       "kind": "file",
       "managedBlockDigest": "sha256:d28d839ca116319972c350fa8c640119d7aa8d0c94f79ea23ca5c48f9fe197da"
     },
     "docs/context/workflows.md": {
-      "digest": "sha256:1f81fd0f1501e84552e93682703546d7a8b9afe65cea011835bd333e4276ec9c",
+      "digest": "sha256:4236d9b81f68dab2983ef97ccbc7052973105fb45240fd0ddaf4904c7d5cb9a6",
       "kind": "file",
       "managedBlockDigest": "sha256:496038520f48e682f2c9ffca16cb91ce9e89a7efba785ddeb09f1d9635bf67b7"
     }
@@ -471,10 +471,10 @@
     "makefile#targets": "sha256:fd8139a4a29e33cd40627181e291746835602322ed394a7bb85bc4b8d3b22a71",
     "tree#depth2": "sha256:947995e42a5f5d44728833d9340bebd1a2589d7aca45020926e61235caeea7d9"
   },
-  "evidenceFileDigest": "sha256:f483a495d7f2a0b322a58355fd3bf5398530e984358ec83dc047f7468b7789c3",
+  "evidenceFileDigest": "sha256:ceb136b9c3d0acf2ece28b631729ba3d1d45498ee5562151e2c3a80be687df5b",
   "fastKey": "sha256:0be4a324acca8a30171335bc419fcf11078f45674e32fb9bedca0757811ad578",
-  "generatedAt": "2026-11-17T22:32:38Z",
-  "generatedBy": "accept",
+  "generatedAt": "2026-12-15T23:18:45Z",
+  "generatedBy": "codex",
   "normalizerVersion": 1,
   "provenance": [
     {
@@ -847,7 +847,7 @@
     "codex"
   ],
   "tool": "contextify",
-  "toolVersion": "0.3.4",
+  "toolVersion": "0.3.5",
   "unverifiedLines": [],
   "version": 2
 }

@@ -239,10 +239,10 @@ Un solo comando ejecuta todas las suites, el contrato del skill y la comprobaci�
 make test
 ```
 
-Esto imprimió el 2026-11-17 (una línea de resumen por suite, en orden de ejecución):
+Esto imprimió el 2026-12-16 (una línea de resumen por suite, en orden de ejecución):
 
 ```text
-tests/test_ctx_check.py        128/128 checks passed
+tests/test_ctx_check.py        150/150 checks passed
 tests/test_verify_claims.py     30/30 checks passed
 tests/test_hooks.py             Ran 22 tests, OK
 tests/test_regressions.py       Ran 25 tests, OK

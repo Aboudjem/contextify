@@ -239,10 +239,10 @@ Une seule commande lance toutes les suites, le contrat du skill et la vérificat
 make test
 ```
 
-Voici ce qu'elle a affiché le 2026-11-17 (une ligne de résumé par suite, dans l'ordre d'exécution) :
+Voici ce qu'elle a affiché le 2026-12-16 (une ligne de résumé par suite, dans l'ordre d'exécution) :
 
 ```text
-tests/test_ctx_check.py        128/128 checks passed
+tests/test_ctx_check.py        150/150 checks passed
 tests/test_verify_claims.py     30/30 checks passed
 tests/test_hooks.py             Ran 22 tests, OK
 tests/test_regressions.py       Ran 25 tests, OK

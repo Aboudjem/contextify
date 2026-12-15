@@ -239,10 +239,10 @@ One command runs every suite, the skill contract and this repo's own drift check
 make test
 ```
 
-It printed this on 2026-11-17 (one summary line per suite, in run order):
+It printed this on 2026-12-16 (one summary line per suite, in run order):
 
 ```text
-tests/test_ctx_check.py        128/128 checks passed
+tests/test_ctx_check.py        150/150 checks passed
 tests/test_verify_claims.py     30/30 checks passed
 tests/test_hooks.py             Ran 22 tests, OK
 tests/test_regressions.py       Ran 25 tests, OK

@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses
 [semantic versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.5] - 2026-12-16
+
+### Fixed
+
+- Generated headers use the same `/contextify:contextify update` command as drift notices, including when a draft keeps the same prose. An unreadable or malformed stamp now reports how to restore it and exits 1. Only a missing stamp takes the first-use path.
+
 ## [0.3.4] - 2026-11-17
 
 ### Changed
