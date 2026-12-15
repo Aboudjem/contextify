@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:18:45Z",
+  "generatedAt": "2026-12-15T23:27:43Z",
   "provenance": [
     {
       "file": "AGENTS.md",
@@ -69,28 +69,28 @@
       "line": 14,
       "lineHash": "sha256:aa72d179175766c9042babf832b96a73e142bff0001fe6bac92165f7f3184454",
       "source": "skills/contextify/SKILL.md:139",
-      "sourceDigest": "sha256:0ef5222c6b95d7b1f9dde6e60f9281bc539116766539903dbb38411ee06157f5"
+      "sourceDigest": "sha256:07b7e41e3730693090f5b36395753d143b7469ef83edabecc79cd265f37253bc"
     },
     {
       "file": "AGENTS.md",
       "line": 14,
       "lineHash": "sha256:aa72d179175766c9042babf832b96a73e142bff0001fe6bac92165f7f3184454",
       "source": "skills/contextify/SKILL.md:84",
-      "sourceDigest": "sha256:6613de40ceae8eb93bb0e29f2f81497e9e84adc487d1b6a60f562dc6cdaab01e"
+      "sourceDigest": "sha256:8eb95b67ee67fcfc1f521d0b35c5bbbadd4d3bebd693768e088bd96d76a66ab2"
     },
     {
       "file": "docs/context/architecture.md",
       "line": 6,
       "lineHash": "sha256:b4e4cfb1c6ed714bc7ae87c33ceabe9c1a2d48a5c1e6c7d90aad65a445e76b6c",
       "source": "skills/contextify/SKILL.md:87",
-      "sourceDigest": "sha256:a94b340c4f64c4b5105f439b6843bd04e61eb5aabad496396c2d65be485ebe1a"
+      "sourceDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "file": "docs/context/architecture.md",
       "line": 6,
       "lineHash": "sha256:b4e4cfb1c6ed714bc7ae87c33ceabe9c1a2d48a5c1e6c7d90aad65a445e76b6c",
       "source": "skills/contextify/SKILL.md:84",
-      "sourceDigest": "sha256:6613de40ceae8eb93bb0e29f2f81497e9e84adc487d1b6a60f562dc6cdaab01e"
+      "sourceDigest": "sha256:8eb95b67ee67fcfc1f521d0b35c5bbbadd4d3bebd693768e088bd96d76a66ab2"
     },
     {
       "file": "docs/context/architecture.md",
@@ -314,14 +314,14 @@
       "line": 13,
       "lineHash": "sha256:f75fd2a67c627c502eb308dfad5265609e81f97b91183878c927c09748c6fae2",
       "source": "skills/contextify/SKILL.md:136",
-      "sourceDigest": "sha256:1a7a9e082450b5c95ddaa349e9072253e713467cd76d01b70e8ed8354f3367fc"
+      "sourceDigest": "sha256:ea736a172a74bef66360bfa4cc4cf5a3bbbe89794ec8988612c93b8e1656bd86"
     },
     {
       "file": "docs/context/workflows.md",
       "line": 13,
       "lineHash": "sha256:f75fd2a67c627c502eb308dfad5265609e81f97b91183878c927c09748c6fae2",
       "source": "skills/contextify/SKILL.md:139",
-      "sourceDigest": "sha256:0ef5222c6b95d7b1f9dde6e60f9281bc539116766539903dbb38411ee06157f5"
+      "sourceDigest": "sha256:07b7e41e3730693090f5b36395753d143b7469ef83edabecc79cd265f37253bc"
     },
     {
       "file": "docs/context/workflows.md",

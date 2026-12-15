@@ -440,7 +440,7 @@
       }
     ]
   },
-  "commit": "2674672726b915561fe93bb1445ddab1c3d3e7bd",
+  "commit": "bada23018e695ea35bec4d609b1626c3d6dd0254",
   "contextFiles": {
     "AGENTS.md": {
       "digest": "sha256:13d4d4c778d4259d611584e868b9b5fd0fe9ee15c35ed934adcb0acae0d49f35",
@@ -471,10 +471,10 @@
     "makefile#targets": "sha256:fd8139a4a29e33cd40627181e291746835602322ed394a7bb85bc4b8d3b22a71",
     "tree#depth2": "sha256:947995e42a5f5d44728833d9340bebd1a2589d7aca45020926e61235caeea7d9"
   },
-  "evidenceFileDigest": "sha256:ceb136b9c3d0acf2ece28b631729ba3d1d45498ee5562151e2c3a80be687df5b",
-  "fastKey": "sha256:0be4a324acca8a30171335bc419fcf11078f45674e32fb9bedca0757811ad578",
-  "generatedAt": "2026-12-15T23:18:45Z",
-  "generatedBy": "codex",
+  "evidenceFileDigest": "sha256:75999320f2f7ff11cb718e5163333308f288c141075416aad4535b52f9e96fee",
+  "fastKey": "sha256:e2657e528a4035fdd611a9a9e0324d0f9f790f826f07bbf877870a1e1a24fad3",
+  "generatedAt": "2026-12-15T23:27:43Z",
+  "generatedBy": "accept",
   "normalizerVersion": 1,
   "provenance": [
     {
@@ -545,28 +545,28 @@
       "line": 14,
       "lineHash": "sha256:aa72d179175766c9042babf832b96a73e142bff0001fe6bac92165f7f3184454",
       "source": "skills/contextify/SKILL.md:139",
-      "sourceDigest": "sha256:0ef5222c6b95d7b1f9dde6e60f9281bc539116766539903dbb38411ee06157f5"
+      "sourceDigest": "sha256:07b7e41e3730693090f5b36395753d143b7469ef83edabecc79cd265f37253bc"
     },
     {
       "file": "AGENTS.md",
       "line": 14,
       "lineHash": "sha256:aa72d179175766c9042babf832b96a73e142bff0001fe6bac92165f7f3184454",
       "source": "skills/contextify/SKILL.md:84",
-      "sourceDigest": "sha256:6613de40ceae8eb93bb0e29f2f81497e9e84adc487d1b6a60f562dc6cdaab01e"
+      "sourceDigest": "sha256:8eb95b67ee67fcfc1f521d0b35c5bbbadd4d3bebd693768e088bd96d76a66ab2"
     },
     {
       "file": "docs/context/architecture.md",
       "line": 6,
       "lineHash": "sha256:b4e4cfb1c6ed714bc7ae87c33ceabe9c1a2d48a5c1e6c7d90aad65a445e76b6c",
       "source": "skills/contextify/SKILL.md:87",
-      "sourceDigest": "sha256:a94b340c4f64c4b5105f439b6843bd04e61eb5aabad496396c2d65be485ebe1a"
+      "sourceDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "file": "docs/context/architecture.md",
       "line": 6,
       "lineHash": "sha256:b4e4cfb1c6ed714bc7ae87c33ceabe9c1a2d48a5c1e6c7d90aad65a445e76b6c",
       "source": "skills/contextify/SKILL.md:84",
-      "sourceDigest": "sha256:6613de40ceae8eb93bb0e29f2f81497e9e84adc487d1b6a60f562dc6cdaab01e"
+      "sourceDigest": "sha256:8eb95b67ee67fcfc1f521d0b35c5bbbadd4d3bebd693768e088bd96d76a66ab2"
     },
     {
       "file": "docs/context/architecture.md",
@@ -790,14 +790,14 @@
       "line": 13,
       "lineHash": "sha256:f75fd2a67c627c502eb308dfad5265609e81f97b91183878c927c09748c6fae2",
       "source": "skills/contextify/SKILL.md:136",
-      "sourceDigest": "sha256:1a7a9e082450b5c95ddaa349e9072253e713467cd76d01b70e8ed8354f3367fc"
+      "sourceDigest": "sha256:ea736a172a74bef66360bfa4cc4cf5a3bbbe89794ec8988612c93b8e1656bd86"
     },
     {
       "file": "docs/context/workflows.md",
       "line": 13,
       "lineHash": "sha256:f75fd2a67c627c502eb308dfad5265609e81f97b91183878c927c09748c6fae2",
       "source": "skills/contextify/SKILL.md:139",
-      "sourceDigest": "sha256:0ef5222c6b95d7b1f9dde6e60f9281bc539116766539903dbb38411ee06157f5"
+      "sourceDigest": "sha256:07b7e41e3730693090f5b36395753d143b7469ef83edabecc79cd265f37253bc"
     },
     {
       "file": "docs/context/workflows.md",
