@@ -31,7 +31,7 @@ it to keep that current. The plugin registers no session-start hooks by default.
 npx skills add Aboudjem/contextify -g -a <agent>
 ```
 
-Replace `<agent>` with a code below. `-g` installs for all your projects; drop it to install in the current project only. Codes and default installation paths were checked against the [skills CLI agent registry](https://github.com/vercel-labs/skills/blob/main/src/agents.ts) on 2026-09-17. The global paths of Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI and OpenCode were re-measured on 2026-11-17: `skills@1.9.0 add -g` into an empty home folder. Environment overrides can change global paths; these are installation destinations, not proof that every host loads context files the same way.
+Replace `<agent>` with a code below. `-g` installs for all your projects; drop it to install in the current project only. Codes and default installation paths were checked against the [skills CLI agent registry](https://github.com/vercel-labs/skills/blob/d153383032d08aacc312a47cfec960175c90ed60/src/agents.ts) on 2026-09-17. The global paths of Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI and OpenCode were re-measured on 2026-11-17: `skills@1.9.0 add -g` into an empty home folder. Environment overrides can change global paths; these are installation destinations, not proof that every host loads context files the same way.
 
 | Agent | `-a` code | Project path | Global path | Context file it reads |
 | --- | --- | --- | --- | --- |
