@@ -470,7 +470,8 @@ for bad_stamp in ("{bad", "", "null", "[]"):
         r = ctx_check(repo6, mode)
         check("6d invalid stamp %r in %s needs repair, never init" % (bad_stamp, mode),
               r.returncode == 1 and not r.stdout and ".contextify/stamp.json" in r.stderr
-              and "restore" in r.stderr and "JSON" in r.stderr and "no stamp" not in r.stderr,
+              and "restore" in r.stderr and "JSON" in r.stderr and "no stamp" not in r.stderr
+              and "delete" in r.stderr and "contextify init" in r.stderr,
               "exit %d stdout=%r stderr=%r" % (r.returncode, r.stdout, r.stderr))
     check("6e check preserves invalid stamp", read(repo6, ".contextify/stamp.json") == bad_stamp)
 

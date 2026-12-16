@@ -2392,9 +2392,10 @@ def load_stamp(root):
     except ValueError:
         stamp = None
     if not isinstance(stamp, dict):
-        raise CtxError("%s must contain a JSON object. Repair the JSON or restore the last "
-                       "good stamp from version control, then run %s check."
-                       % (STAMP_REL, CLAUDE_COMMAND), 1)
+        raise CtxError("%s must contain a JSON object. To fix it, restore the last good stamp "
+                       "from version control, or delete the file and run %s init to make a new one, "
+                       "then run %s check."
+                       % (STAMP_REL, CLAUDE_COMMAND, CLAUDE_COMMAND), 1)
     return stamp
 
 

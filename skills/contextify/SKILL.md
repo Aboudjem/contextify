@@ -3,13 +3,13 @@ name: contextify
 description: >-
   Know when your agent instructions point at something gone. One AGENTS.md for all your agents and a
   local check that costs no tokens. Use when the user says "contextify", "contextify this repo", "write
-  an AGENTS.md", "generate CLAUDE.md", "agent context", or "context file is stale", or asks to merge CLAUDE.md, .cursorrules and Copilot
-  instructions into one file or to find outdated paths in them, or when a repo has no
-  instruction file at all, or the one it has names a command that no longer exists. Writes one AGENTS.md
-  plus thin pointers for Claude Code, Codex, Gemini CLI, Cursor and Copilot, so the same instructions are
-  never copied into five files. Every line traces to a file the run read, or it is omitted, or it is
-  labelled unverified. The drift check is a shell script: it spends zero tokens, calls no model, and
-  never rewrites a file on its own. Use this when a one-off /init file needs a committed stamp,
+  an AGENTS.md", "generate CLAUDE.md", "agent context", or "context file is stale", or asks to
+  merge CLAUDE.md, .cursorrules and Copilot instructions into one file or to find outdated paths in
+  them, or when a repo has no instruction file at all, or the one it has names a command that no
+  longer exists. Writes one AGENTS.md plus thin pointers for Claude Code, Codex, Gemini CLI, Cursor
+  and Copilot, so instructions are never copied into five files. Each line traces to a file the run read, or
+  it is omitted, or it is labelled unverified. The drift check is a shell script: zero tokens, no model
+  call, and it never rewrites a file on its own. Use this when a one-off /init file needs a committed stamp,
   supporting architecture or workflow docs, or checks at Git commit and push instead of session startup.
 argument-hint: "[init|update|check|accept] [path]"
 license: MIT

@@ -8,7 +8,8 @@ All notable changes to this project are documented here. The format is based on
 
 ### Fixed
 
-- Generated headers use the same `/contextify:contextify update` command as drift notices, including when a draft keeps the same prose. An unreadable or malformed stamp now reports how to restore it and exits 1. Only a missing stamp takes the first-use path.
+- Generated headers use the same `/contextify:contextify update` command as drift notices, including when a draft keeps the same prose. An unreadable or malformed stamp now reports how to restore it (or delete it and run `init`) and exits 1. Only a missing stamp takes the first-use path.
+- Behaviour change: a malformed stamp now makes `check --git` and `check --ci` exit 1 (before: exit 0), so an installed commit hook or CI job stops until the stamp is restored or re-created.
 
 ## [0.3.4] - 2026-11-17
 
